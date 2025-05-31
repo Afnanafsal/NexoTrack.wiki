@@ -2,7 +2,7 @@
 ### Advanced Location Tracking & Attendance Management System
 
 <div align="center">
-  <img src="assets/applogo.png" alt="NexoTrack Logo" width="128" height="128">
+  <img src= (https://raw.githubusercontent.com/Afnanafsal/NexoTrack/main/assets/applogo.png)" alt="NexoTrack Logo" width="128" height="128">
   
   [![Flutter](https://img.shields.io/badge/Flutter-3.7.2+-02569B?style=for-the-badge&logo=flutter)](https://flutter.dev)
   [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com)
